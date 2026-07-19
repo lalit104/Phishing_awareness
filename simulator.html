@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulators | Phishing Awareness Training</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mark-visited="visited-simulator">
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="fa-solid fa-shield-virus me-2"></i>Phishing Awareness</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="learn.html">Learn</a></li>
+        <li class="nav-item"><a class="nav-link active" href="simulator.html">Examples</a></li>
+        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="report.html">Tips</a></li>
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Contact</a></li>
+        <li class="nav-item ms-lg-2"><button class="btn btn-sm outline-btn" data-theme-toggle><i class="fa-solid fa-moon me-1"></i> Dark Mode</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="section-padding pt-5 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12" data-aos="fade-up">
+        <div class="section-card p-4 p-md-5">
+          <span class="badge badge-soft rounded-pill px-3 py-2 mb-3">Interactive Simulations</span>
+          <h1 class="section-title">Practice spotting suspicious content in realistic examples.</h1>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="sim-card p-4 h-100">
+          <h3 class="mb-3">Fake Email Simulator</h3>
+          <p class="text-muted">Click highlighted parts of the email to see why each element is dangerous.</p>
+          <div id="phishing-email" class="card p-4">
+            <div class="mb-3"><strong data-suspicious="sender" data-label="Suspicious sender">From:</strong> <span data-suspicious="sender" data-label="Suspicious sender">Amazon Support &lt;security@arnazon-login.com&gt;</span></div>
+            <div class="mb-3"><strong>Subject:</strong> Account Verification Required</div>
+            <p><span data-suspicious="urgency" data-label="Urgent language">Your account will be suspended in 30 minutes.</span> We notice unusual activity and ask you to <span data-suspicious="login" data-label="Fake login request">sign in here to confirm your identity</span>.</p>
+            <p><span data-suspicious="grammar" data-label="Grammar mistakes">We has detected problem with your order and your acccount need action now.</span></p>
+            <p><span data-suspicious="link" data-label="Suspicious link">https://arnazon-login.com/verify</span></p>
+            <p><span data-suspicious="attachment" data-label="Unexpected attachment">Attached: invoice.zip</span></p>
+          </div>
+          <div id="email-note" class="alert alert-warning mt-3 mb-0">Click a suspicious part to learn why it is dangerous.</div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="sim-card p-4 h-100">
+          <h3 class="mb-3">Fake Website Simulator</h3>
+          <p class="text-muted">This banking login form looks normal, but the domain and request behavior are fake.</p>
+          <div class="card p-4">
+            <div class="mb-3 text-center">
+              <i class="fa-solid fa-building-columns fa-3x text-info mb-2"></i>
+              <h4>Secure Bank Login</h4>
+              <p class="small mb-0">https://secure-bank-login.net</p>
+            </div>
+            <form id="fake-bank-login">
+              <div class="mb-3"><label class="form-label">Username</label><input class="form-control" type="text" required></div>
+              <div class="mb-3"><label class="form-label">Password</label><input class="form-control" type="password" required></div>
+              <button class="btn glow-btn w-100" type="submit">Login</button>
+            </form>
+            <div id="website-warning" class="alert alert-danger mt-3 d-none mb-0"><strong>This website is fake. Never enter your credentials.</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="footer py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <p class="mb-0">&copy; 2026 Phishing Awareness Training. All rights reserved.</p>
+    <small class="text-muted">Practice safely with realistic examples.</small>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init({ duration: 700, once: true });</script>
+<script src="js/app.js"></script>
+<script src="js/simulator.js"></script>
+</body>
+</html>
